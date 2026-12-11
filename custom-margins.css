@@ -1,0 +1,36 @@
+/* Paragraphs */
+.ContentEditable__root p {
+  margin-top: 0 !important;
+  margin-bottom: 1.4em !important;
+}
+
+/* Headings */
+.ContentEditable__root h1 {
+  margin-top: 2.0em !important;
+  margin-bottom: 0.75em !important;
+}
+
+.ContentEditable__root h2 {
+  margin-top: 1.75em !important;
+  margin-bottom: 0.65em !important;
+}
+
+.ContentEditable__root h3 {
+  margin-top: 1.5em !important;
+  margin-bottom: 0.5em !important;
+}
+
+/* Lists, Quotes, Code Blocks, and Dividers */
+.ContentEditable__root ul,
+.ContentEditable__root ol,
+.ContentEditable__root blockquote,
+.ContentEditable__root pre,
+.ContentEditable__root hr {
+  margin-top: 1.25em !important;
+  margin-bottom: 1.25em !important;
+}
+
+/* Space between individual list items */
+.ContentEditable__root li {
+  margin-bottom: 0.4em !important;
+}
