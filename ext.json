@@ -1,0 +1,11 @@
+{
+  "identifier": "com.custom.super-margins",
+  "name": "Custom Super Margins",
+  "content_type": "SN|Theme",
+  "area": "themes",
+  "version": "1.0.0",
+  "description": "Custom vertical spacing for Super editor blocks.",
+  "layerable": true,
+  "url": "https://jpbaril.github.io/sn_styles/custom-margins.css",
+  "latest_url": "https://jpbaril.github.io/sn_styles/ext.json"
+}
